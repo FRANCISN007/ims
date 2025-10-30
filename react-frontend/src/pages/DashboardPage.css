@@ -1,0 +1,128 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  background-color: #3e66a3;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 190px;
+  background: #1f2937;
+  color: white;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  border-radius: 0 10px 10px 0;
+}
+
+.sidebar-title {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f2f1f3;
+  padding-bottom: 8px;
+}
+
+.sidebar-button {
+  background: transparent;
+  border: none;
+  color: #d1d5db;
+  text-align: left;
+  padding: 12px 14px;
+  margin: 8px 0;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  width: 100%;
+}
+
+.sidebar-button:hover {
+  background-color: #4ade80;
+  color: #111827;
+}
+
+.sidebars-button {
+  background-color: #3e66a3;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  border-radius: 6px;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: auto;
+}
+
+.sidebars-button:hover {
+  background-color: #2e518c;
+}
+
+.logout-button {
+  background-color: #b91c1c;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 2px solid #ef4444;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.logout-button:hover {
+  background-color: #7f1d1d;
+}
+
+.main-content {
+  flex: 1;
+  background-color: #c5ccd8;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 65px;
+  padding: 0 15px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.content-area {
+  flex: 1;
+  background-color: #e2d8d8f8;
+  border-radius: 16px;
+  padding: 20px 30px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: auto;
+}
+
+.action-button {
+  background-color: transparent;
+  color: #333;
+  border: 1px solid #c2bfda;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.action-button:hover {
+  color: #3301fa;
+  border-color: #5537c4;
+}
